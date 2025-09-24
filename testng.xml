@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Selenium Automation Test Suite">
+    <test name="Actual Login Tests">
+        <classes>
+            <class name="tests.ActualLoginTest"/>
+        </classes>
+    </test>
+    <test name="Medical Website Tests">
+        <classes>
+            <class name="tests.MedicalWebsiteTest"/>
+        </classes>
+    </test>
+    <!-- Keep old tests for reference
+    <test name="Explore Website">
+        <classes>
+            <class name="tests.ExploreWebsiteTest"/>
+        </classes>
+    </test>
+    <test name="Login Tests">
+        <classes>
+            <class name="tests.LoginTest"/>
+        </classes>
+    </test>
+    -->
+</suite>
